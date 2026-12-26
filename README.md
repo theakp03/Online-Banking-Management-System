@@ -183,21 +183,55 @@ The backend is responsible for enforcing authorization. Hiding a page or button 
 
 ## Screenshots
 
-Add screenshots of the application here as the UI is finalized. Suggested screenshots:
+The following screenshots show the main dashboards and workflows available to each user role. All images are stored in the repository's `Documents/` folder.
 
-- Login and registration
-- Customer dashboard
-- Account request and staff approval workflow
-- Fund transfer and transaction history
-- Loan application and payment views
-- Manager dashboard
-- Administrator dashboard
+### Customer Dashboard
 
-Example:
+Customers can view their account balances, linked accounts, recent transactions, and access common banking services such as transfers, account requests, loan applications, and bill payments.
 
-```md
-![Customer Dashboard](docs/screenshots/customer-dashboard.png)
-```
+<p align="center">
+  <img src="Documents/Customer1.png" alt="Customer dashboard overview" width="850">
+</p>
+
+<p align="center">
+  <img src="Documents/Customer2.png" alt="Customer banking services" width="850">
+</p>
+
+### Banking Staff Dashboard
+
+Banking staff can monitor account requests and review loan applications, including approving or rejecting pending applications.
+
+<p align="center">
+  <img src="Documents/staff1.png" alt="Banking staff dashboard and customer account requests" width="850">
+</p>
+
+<p align="center">
+  <img src="Documents/staff2.png" alt="Banking staff loan application management" width="850">
+</p>
+
+### Manager Dashboard
+
+Managers get an overview of banking operations, account statistics, customer balances, and loan applications, with controls for reviewing pending loans.
+
+<p align="center">
+  <img src="Documents/manager1.png" alt="Manager banking overview" width="850">
+</p>
+
+<p align="center">
+  <img src="Documents/manager2.png" alt="Manager account and loan management" width="850">
+</p>
+
+### Administrator Dashboard
+
+Administrators can monitor system-wide statistics and manage registered users and their assigned roles.
+
+<p align="center">
+  <img src="Documents/admin1.png" alt="Administrator system overview" width="850">
+</p>
+
+<p align="center">
+  <img src="Documents/admin2.png" alt="Administrator user and role management" width="850">
+</p>
 
 ## Future Improvements
 
