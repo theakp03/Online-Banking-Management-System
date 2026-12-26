@@ -185,6 +185,18 @@ The backend is responsible for enforcing authorization. Hiding a page or button 
 
 The following screenshots show the main dashboards and workflows available to each user role. All images are stored in the repository's `Documents/` folder.
 
+### Authentication
+
+The application provides dedicated login and registration screens for users to securely access the banking platform and create an account.
+
+<p align="center">
+  <img src="Documents/login.png" alt="Online banking login page" width="850">
+</p>
+
+<p align="center">
+  <img src="Documents/register.png" alt="Online banking user registration page" width="850">
+</p>
+
 ### Customer Dashboard
 
 Customers can view their account balances, linked accounts, recent transactions, and access common banking services such as transfers, account requests, loan applications, and bill payments.
